@@ -3,9 +3,9 @@ class Wtcode < Formula
   homepage "https://pypi.org/project/wtcode/"
   head "https://github.com/netj/wtcode.git", branch: "main"
 
-  url "https://github.com/netj/wtcode/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "ac1fb159dce2a705fe2ba683f3247fe961c67a7d1b72d1e572cbe62079fdd043"
-  version "0.7.1"
+  url "https://github.com/netj/wtcode/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "83cc49008a0a493db4f4d27bad55cbad2e57cbc3e6f125a68922e40496feae24"
+  version "0.8.0"
   license "MIT"
 
   depends_on "fzf" => :recommended
