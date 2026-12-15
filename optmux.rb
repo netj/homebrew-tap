@@ -1,9 +1,9 @@
 class Optmux < Formula
   desc "Optimal, opinionated, batteries-included TMUX — recommended extras"
   homepage "https://pypi.org/project/optmux/"
-  url "https://github.com/netj/optmux/archive/refs/tags/v0.21.0.tar.gz"
-  sha256 "54abc19814a13ad2b61a0bc65ce7c6732a2549d9c33e21cedfe51e6dc144a6c1"
-  version "0.21.0"
+  url "https://github.com/netj/optmux/archive/refs/tags/v0.21.1.tar.gz"
+  sha256 "fd23a029ad0aef56782202f850758b1887bf393f520f40582e55d005ca0208b6"
+  version "0.21.1"
   license "MIT"
 
   depends_on "uv" => :build
